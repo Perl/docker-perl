@@ -105,11 +105,11 @@ my %install_modules = (
     sha256 => "a0be800ff4852b1567ee5500e772417ad7a360abff80c01b5b875c15d44be832",
   },
   netssleay => {
-    name => "Net-SSLeay-1.96",
-    url  => "https://www.cpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-1.96.tar.gz",
+    name => "Net-SSLeay-2.00",
+    url  => "https://www.cpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-2.00.tar.gz",
 
     # sha256 taken from http://www.cpan.org/authors/id/C/CH/CHRISN/CHECKSUMS
-    sha256 => "ab213691685fb2a576c669cbc8d9266f8165a31563ad15b7c4030b94adfc0753",
+    sha256 => "627696f75665d85f6ad0a1b46bbe1e2aec0d4e6a194d9b7168c81f477df8923f",
   },
 );
 
