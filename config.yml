@@ -8,8 +8,8 @@ options:
   threaded: "-Dusethreads"
 
 releases:
-  - version: 5.45.5
-    sha256:  43942ec8a80396abe4d688a6abbc27287442a8073e1a563fb70feb74676db131
+  - version: 5.45.6
+    sha256:  b26065040d58bc4edd724b77b779bb85eb7cbaca2b2ac0ec8ebbad6c41dd3141
     extra_flags: "-Dusedevel -Dversiononly=undef"
     debian_release:
       - bookworm
